@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Gull Rock — a point and click adventure</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #120e0c;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    color: #f7e8c8;
+  }
+  #game {
+    display: block;
+    width: min(1280px, 100vw);
+    height: auto;
+    cursor: pointer;
+    image-rendering: auto;
+  }
+  #caption {
+    max-width: 1280px;
+    padding: 10px 16px 18px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #c9b48a;
+    text-align: center;
+  }
+  #caption b { color: #ffd76a; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="caption">
+  <b>The Last Light of Gull Rock.</b> The lamp is dark and a ship is due tonight.
+  Click a glowing spot to walk over and look, take, talk or use it. Click an item
+  in your satchel, then click something in the world to use it there. Keys 1–4 pick
+  satchel items, H asks for a hint, Esc puts an item away.
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
